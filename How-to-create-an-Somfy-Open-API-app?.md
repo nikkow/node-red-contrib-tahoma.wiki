@@ -1,3 +1,7 @@
+*********
+**Note:** This guide only applies for v2.x. 
+*********
+
 This guide will help you create the required app on the Somfy Open API portal. 
 
 1. Please connect to the Developer Portal located at https://developer.somfy.com/ using your regular Somfy/Tahoma account.
