@@ -1,5 +1,5 @@
 > [!NOTE]  
-> This guide only applies for **v2.x.**
+> This guide should not be used any longer. Somfy removed the _developer portal_ used to manage apps.
 
 This guide will help you create the required app on the Somfy Open API portal. 
 
