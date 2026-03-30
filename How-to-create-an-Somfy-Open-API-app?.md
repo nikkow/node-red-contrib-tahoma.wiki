@@ -1,6 +1,5 @@
-*********
-**Note:** This guide only applies for v2.x. 
-*********
+> [!NOTE]  
+> This guide only applies for **v2.x.**
 
 This guide will help you create the required app on the Somfy Open API portal. 
 
